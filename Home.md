@@ -6,6 +6,10 @@
 
 ngx-alertifying library is a valuable tool for developers seeking a straightforward and stylish method to display important messages within their Angular applications. Our alert message component provides instant feedback on actions, errors, or confirmations, enhancing user experience significantly.
 
+## Dependencies
+
+- @angular/common: ^15.2.0
+
 ## Key Features
 
 - **Complete Customization:** Tailor alert messages to match your application perfectly by choosing colors, icons, and animations.
